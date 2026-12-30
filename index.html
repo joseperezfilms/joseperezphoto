@@ -120,7 +120,7 @@
   .mobile-menu{display:none;border-top:1px solid var(--line-dark);padding:18px 20px 26px;}
   .mobile-menu.open{display:grid;gap:18px;}
   .mobile-menu a{font-family:var(--f-mono);font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;}
-  @media(min-width:1000px){ .nav-links{display:flex;} .menu-btn,.mobile-menu,.mobile-menu.open{display:none;} }
+  @media(min-width:1200px){ .nav-links{display:flex;} .menu-btn,.mobile-menu,.mobile-menu.open{display:none;} }
 
   /* HERO */
   .hero{padding:56px 0 64px;overflow:hidden;}
@@ -468,6 +468,9 @@
   .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
   @media(min-width:900px){ .pgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;} }
   @media(min-width:900px){ .pgrid.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:820px;} }
+  .pgrid.land{grid-template-columns:minmax(0,1fr);}
+  .pgrid.land .ph{aspect-ratio:3/2;} .pgrid.land .tall .ph{aspect-ratio:3/4;} .land .ptile img{object-position:center;}
+  @media(min-width:760px){ .pgrid.land{grid-template-columns:.78fr 1fr;} .land .full{grid-column:1/-1;} .land .tall{grid-row:2/4;} .pgrid.land .tall .ph{aspect-ratio:auto;flex:1 1 0;min-height:0;} .land .tall img{position:absolute;inset:0;} }
   .ptile{display:flex;flex-direction:column;padding:0;margin:0;border:2px solid var(--ink);background:var(--paper);color:var(--ink);cursor:zoom-in;text-align:left;}
   .grunge .ptile{border-color:rgba(255,255,255,.85);background:var(--ink);color:var(--paper);}
   .ptile .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:#111;}
@@ -490,11 +493,11 @@
   .photo-split .split-img img{filter:none;}
   .what{display:grid;gap:0;border:2px solid var(--ink);margin-top:48px;}
   @media(min-width:760px){ .what{grid-template-columns:repeat(2,1fr);} }
-  @media(min-width:1100px){ .what{grid-template-columns:repeat(4,1fr);} }
+  @media(min-width:1100px){ .what{grid-template-columns:repeat(5,1fr);} }
   .what a{display:block;padding:30px 26px 32px;text-decoration:none;border-bottom:2px solid var(--ink);transition:background .25s,color .25s;}
   .what a:last-child{border-bottom:0;}
-  @media(min-width:760px){ .what a:nth-child(odd){border-right:2px solid var(--ink);} .what a:nth-last-child(-n+2){border-bottom:0;} }
-  @media(min-width:1100px){ .what a{border-bottom:0!important;border-right:2px solid var(--ink);} .what a:last-child{border-right:0;} }
+  @media(min-width:760px){ .what a:nth-child(odd){border-right:2px solid var(--ink);} .what a:last-child{grid-column:1/-1;border-right:0;} }
+  @media(min-width:1100px){ .what a{border-bottom:0!important;border-right:2px solid var(--ink);} .what a:last-child{border-right:0;grid-column:auto;} }
   .what a:hover{background:var(--ink);color:var(--paper);}
   .what .wide.n{font-size:2.6rem;color:var(--red);}
   .what h3{font-size:1.3rem;margin:16px 0 10px;}
@@ -512,6 +515,7 @@
       <a href="#events">Events</a>
       <a href="#product">Product</a>
       <a href="#food">Food</a>
+      <a href="#landscapes">Landscapes</a>
       <a href="https://joseperezfilms.com">Films</a>
       <a href="#contact" class="btn btn-white">Book a Shoot</a>
     </nav>
@@ -522,6 +526,7 @@
     <a href="#events">Events</a>
     <a href="#product">Product &amp; Industrial</a>
     <a href="#food">Food</a>
+      <a href="#landscapes">Landscapes</a>
     <a href="https://joseperezfilms.com">Films</a>
     <a href="#contact" class="btn btn-white">Book a Shoot</a>
   </nav>
@@ -544,7 +549,7 @@
         <a href="#portraits" class="btn btn-red">View the Work <span aria-hidden="true">&rarr;</span></a>
         <a href="#contact" class="btn btn-line">Book a Shoot</a>
       </div>
-      <p class="cred mono reveal"><span>Since 2011</span><span>Portraits</span><span>Events</span><span>Product &amp; Industrial</span><span>Food</span></p>
+      <p class="cred mono reveal"><span>Since 2011</span><span>Portraits</span><span>Events</span><span>Product &amp; Industrial</span><span>Food</span><span>Landscapes</span></p>
     </div>
   </div>
 </section>
@@ -561,12 +566,13 @@
 <section class="light" style="padding-top:110px;">
   <div class="wrap">
     <span class="label reveal">What I Shoot</span>
-    <h2 class="wide h-lg reveal">Four ways to <span class="hl">hold a moment.</span></h2>
+    <h2 class="wide h-lg reveal">Five ways to <span class="hl">hold a moment.</span></h2>
     <div class="what stagger">
       <a href="#portraits" class="reveal"><span class="wide n">01</span><h3 class="wide">Portraits</h3><p>Red carpets, streetwear, fitness and brand portraits.</p></a>
       <a href="#events" class="reveal"><span class="wide n">02</span><h3 class="wide">Events</h3><p>Launches, galas, worship nights and parties, as they happen.</p></a>
       <a href="#product" class="reveal"><span class="wide n">03</span><h3 class="wide">Product &amp; Industrial</h3><p>Bottles, merch, craft goods and the shops that make them.</p></a>
       <a href="#food" class="reveal"><span class="wide n">04</span><h3 class="wide">Food</h3><p>Pan dulce to catered spreads, shot to make you hungry.</p></a>
+      <a href="#landscapes" class="reveal"><span class="wide n">05</span><h3 class="wide">Land&shy;scapes</h3><p>Los Angeles, San Francisco and Nevada, from the street and from the air.</p></a>
     </div>
   </div>
 </section>
@@ -642,6 +648,22 @@
     <div class="pgrid two">
       <button class="ptile reveal" data-full="images/food/conchas_tray_coffee.jpg" data-caption="Pan Dulce"><span class="ph"><img src="images/food/conchas_tray_coffee.jpg" alt="Pan dulce food photography" loading="lazy" decoding="async"></span><span class="cap"><span class="wide">Pan Dulce</span><span class="mono">Bakery</span></span></button>
       <button class="ptile reveal" data-full="images/food/frontera_platters_hires.jpg" data-caption="The Spread"><span class="ph"><img src="images/food/frontera_platters_hires.jpg" alt="Catered appetizer platters" loading="lazy" decoding="async"></span><span class="cap"><span class="wide">The Spread</span><span class="mono">Catering</span></span></button>
+    </div>
+  </div>
+</section>
+
+<!-- 05 LANDSCAPES -->
+<section class="fog" id="landscapes">
+  <div class="wrap">
+    <div class="gal-head">
+      <div class="reveal"><span class="label">05 / Landscapes</span><h2 class="wide h-lg">From the street <span class="hl">to the sky.</span></h2></div>
+      <span class="mono count-note reveal">4 photos &middot; tap to view</span>
+    </div>
+    <div class="pgrid land">
+      <button class="ptile full reveal" data-full="images/landscapes/aerial_la.jpg" data-caption="Los Angeles"><span class="ph"><img src="images/landscapes/aerial_la.jpg" alt="Aerial fisheye view over downtown Los Angeles at dusk" loading="lazy" decoding="async"></span><span class="cap"><span class="wide">Los Angeles</span><span class="mono">Aerial</span></span></button>
+      <button class="ptile tall reveal" data-full="images/landscapes/nevada.jpg" data-caption="Nevada"><span class="ph"><img src="images/landscapes/nevada.jpg" alt="Black and white aerial of desert mountains in Nevada" loading="lazy" decoding="async"></span><span class="cap"><span class="wide">Nevada</span><span class="mono">Aerial</span></span></button>
+      <button class="ptile  reveal" data-full="images/landscapes/dtla_rialto.jpg" data-caption="Downtown LA"><span class="ph"><img src="images/landscapes/dtla_rialto.jpg" alt="Black and white street view of the Rialto and Tower theatre marquees in downtown Los Angeles" loading="lazy" decoding="async"></span><span class="cap"><span class="wide">Downtown LA</span><span class="mono">Street</span></span></button>
+      <button class="ptile  reveal" data-full="images/landscapes/sf_street.jpg" data-caption="San Francisco"><span class="ph"><img src="images/landscapes/sf_street.jpg" alt="San Francisco street lined with shop signs and fire escapes" loading="lazy" decoding="async"></span><span class="cap"><span class="wide">San Francisco</span><span class="mono">Street</span></span></button>
     </div>
   </div>
 </section>
@@ -723,7 +745,7 @@
       </div>
       <div class="foot-col">
         <h3>Gallery</h3>
-        <ul><li><a href="#portraits">Portraits</a></li><li><a href="#events">Events</a></li><li><a href="#product">Product</a></li><li><a href="#food">Food</a></li><li><a href="#contact">Contact</a></li></ul>
+        <ul><li><a href="#portraits">Portraits</a></li><li><a href="#events">Events</a></li><li><a href="#product">Product</a></li><li><a href="#food">Food</a></li><li><a href="#landscapes">Landscapes</a></li><li><a href="#contact">Contact</a></li></ul>
       </div>
       <div class="foot-col">
         <h3>Elsewhere</h3>
